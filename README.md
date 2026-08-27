@@ -5,6 +5,6 @@
 ## what I'm currently working on
 - full-stack projects
 - various .NET projects
-- two internships
+- two internships (data analyst & software dev)
 ## tech & tools
 Experimenting with multiple languages, frameworks, and work environments to expand my skillset
