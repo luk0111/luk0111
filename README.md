@@ -1,6 +1,6 @@
 # hi, I'm Luca!
 
-20, passionate comp. science student, currently working as an intern at Siemens R&D
+passionate comp. science student, currently working as an intern at Siemens R&D
 
 ## what I'm currently working on
 - full-stack projects
